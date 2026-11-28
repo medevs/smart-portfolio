@@ -1000,6 +1000,36 @@ html[data-farm-phase="color"] .farm-ui {
 .legal-footer a {
   color: inherit;
   font-weight: 750;
+  white-space: nowrap;
+}
+
+.legal-footer a:focus-visible {
+  outline: 2px solid #3a2c24;
+  outline-offset: -2px;
+  border-radius: 4px;
+}
+
+.legal-footer-cta {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .legal-footer {
+    height: 44px;
+    gap: 10px;
+    padding: 0 8px;
+    font-size: 11px;
+  }
+
+  .legal-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .farm-stage {
+    inset: 0 0 44px;
+  }
 }
 
 .paper-page {
