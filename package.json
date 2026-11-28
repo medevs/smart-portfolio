@@ -37,7 +37,7 @@
     "dotenv": "^16.6.1",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.503.0",
-    "next": "16.4.3",
+    "next": "^16.4.6",
     "next-themes": "^0.2.1",
     "postcss": "^8.5.32",
     "postprocessing": "^6.39.5",
@@ -57,8 +57,8 @@
   "devDependencies": {
     "@react-three/test-renderer": "^9.1.1",
     "@webgpu/glslang": "^0.0.15",
-    "eslint": "^10.14.0",
-    "eslint-config-next": "16.4.3",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.4.6",
     "eslint-config-prettier": "^10.1.8",
     "prettier": "3.9.10"
   },
