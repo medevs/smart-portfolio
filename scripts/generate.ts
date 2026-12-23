@@ -102,7 +102,6 @@ async function generateEmbeddings() {
     // === PERSONAL INFO DOCUMENT ===
     console.log("\n📄 Creating personal info document...");
     const githubLink = socialLinks.find((l) => l.name === "GitHub");
-    const linkedinLink = socialLinks.find((l) => l.name === "LinkedIn");
 
     const personalInfoContent = `
 # About ${personalInfo.fullName}
@@ -110,10 +109,9 @@ async function generateEmbeddings() {
 ## Personal Information
 Name: ${personalInfo.fullName}
 Title: ${personalInfo.title}
-Email: ${personalInfo.email}
+Contact: ${personalInfo.contact}
 Location: ${personalInfo.location.display}
 GitHub: ${githubLink?.url || "N/A"}
-LinkedIn: ${linkedinLink?.url || "N/A"}
 Website: ${personalInfo.website}
 
 ## Professional Summary
@@ -340,9 +338,8 @@ Description: ${cert.description}
 - Experience with LangChain, OpenAI, and RAG systems
 
 ### Contact
-- Email: ${personalInfo.email}
+- Contact: ${personalInfo.contact}
 - GitHub: ${githubLink?.url || "N/A"}
-- LinkedIn: ${linkedinLink?.url || "N/A"}
 - Website: ${personalInfo.website}
 
 ### Why Hire ${personalInfo.firstName}?
@@ -371,9 +368,8 @@ Description: ${cert.description}
 # How to Contact and Hire ${personalInfo.firstName}
 
 ## Contact Information
-- Email: ${personalInfo.email}
+- Contact: ${personalInfo.contact}
 - GitHub: ${githubLink?.url || "N/A"}
-- LinkedIn: ${linkedinLink?.url || "N/A"}
 - Website: ${personalInfo.website}
 - Location: ${personalInfo.location.display}
 
@@ -381,10 +377,7 @@ Description: ${cert.description}
 ${personalInfo.availability.message}
 
 ## Preferred Contact Method
-Email is the best way to reach ${personalInfo.firstName}: ${personalInfo.email}
-
-## Download Resume
-${personalInfo.firstName}'s CV/Resume can be downloaded from: ${personalInfo.resumeUrl}
+The best way to reach ${personalInfo.firstName}: ${personalInfo.contact}
 `;
 
     allDocuments.push(

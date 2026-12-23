@@ -10,7 +10,7 @@ import {
 } from "../../../../utils/markdown";
 import Link from "next/link";
 import { ArrowLeft, Calendar, Clock, Tag, User, Terminal } from "lucide-react";
-import heroImage from "@/assets/Ahmed.jpeg";
+import heroImage from "@/assets/profile.png";
 
 export async function generateStaticParams() {
   const paths = await getAllPostIds();

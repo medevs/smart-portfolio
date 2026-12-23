@@ -1,5 +1,4 @@
 import type { HeroContent } from "./types";
-import { personalInfo } from "./personal";
 
 export const heroContent: HeroContent = {
   greeting: "Hi, I'm",
@@ -12,8 +11,8 @@ export const heroContent: HeroContent = {
   description: `Building intelligent software with modern web technologies. Specializing in React, Next.js, and AI/ML integration.`,
   ctaButtons: {
     primary: {
-      text: "Download CV",
-      href: personalInfo.resumeUrl,
+      text: "See my code",
+      href: "https://github.com/medevs",
       icon: "Download",
     },
   },

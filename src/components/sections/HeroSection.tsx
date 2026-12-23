@@ -145,11 +145,11 @@ export default function HeroSection() {
             <span>{personalInfo.location.display}</span>
           </span>
           <a
-            href={`mailto:${personalInfo.email}`}
+            href={`https://${personalInfo.contact}`}
             className="flex items-center gap-1 hover:text-terminal-cyan transition-colors min-w-0"
           >
             <Mail className="w-3 h-3 text-terminal-cyan flex-shrink-0" />
-            <span className="truncate">{personalInfo.email}</span>
+            <span className="truncate">{personalInfo.contact}</span>
           </a>
         </motion.div>
 

@@ -2,18 +2,17 @@ import type { Experience } from "./types";
 
 export const experiences: Experience[] = [
   {
-    id: "Software company-2021",
+    id: "fulltime-2021",
     company: "Software company",
-    companyUrl: "",
     role: "Full Stack Developer",
     period: "2021 - Present",
     startDate: "Aug 2021",
     endDate: "Present",
     location: "Germany",
     description:
-      "Further development of the enterprise software business software (PHP, MySQL, Ext and Webix js). Optimization of database queries and performance. Implementation of new features focusing on user-friendliness. Application of best practices in software development and code optimization. Conducting unit tests and collaborating on CI/CD processes.",
+      "Further development of enterprise software (PHP, MySQL, Ext and Webix js). Optimization of database queries and performance. Implementation of new features focusing on user-friendliness. Application of best practices in software development and code optimization. Conducting unit tests and collaborating on CI/CD processes.",
     achievements: [
-      "Developed and maintained enterprise software business software",
+      "Developed and maintained enterprise software",
       "Optimized database queries for better performance",
       "Implemented new features focusing on UX",
       "Contributed to CI/CD processes and unit testing",
@@ -58,7 +57,7 @@ export const experiences: Experience[] = [
     type: "freelance",
   },
   {
-    id: "hm-2019",
+    id: "internship-2019",
     company: "Web agency",
     role: "NodeJS Developer",
     period: "2019",

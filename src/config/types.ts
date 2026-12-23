@@ -5,7 +5,8 @@ export interface PersonalInfo {
   firstName: string;
   lastName: string;
   fullName: string;
-  email: string;
+  /** Public contact address without https:// */
+  contact: string;
   location: {
     city: string;
     country: string;
@@ -16,7 +17,6 @@ export interface PersonalInfo {
     status: "available" | "busy" | "unavailable";
     message: string;
   };
-  resumeUrl: string;
   profileImage: string;
   website: string;
   summary: string;

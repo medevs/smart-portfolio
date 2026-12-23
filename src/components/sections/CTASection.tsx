@@ -43,7 +43,7 @@ export default function CTASection() {
           className="flex flex-wrap justify-center gap-1.5"
         >
           <a
-            href={`mailto:${personalInfo.email}`}
+            href={`https://${personalInfo.contact}`}
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg
                        bg-gradient-to-r from-terminal-green to-terminal-cyan
                        text-background dark:text-foreground font-medium text-[10px]
@@ -51,7 +51,7 @@ export default function CTASection() {
                        transition-all duration-300"
           >
             <Mail size={11} />
-            <span>Email</span>
+            <span>Write to me on X</span>
           </a>
 
           {linkedinLink && (

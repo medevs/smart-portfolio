@@ -49,7 +49,7 @@ smart-portfolio/
 │   │   ├── layout.tsx
 │   │   └── page.tsx
 │   ├── assets/
-│   │   └── Ahmed.jpeg
+│   │   └── profile.png
 │   ├── components/
 │   │   ├── AIChatBox.tsx
 │   │   ├── AIChatButton.tsx

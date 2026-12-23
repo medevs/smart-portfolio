@@ -57,7 +57,6 @@ const slashCommands: Record<string, SlashCommand> = {
 };
 
 const githubLink = socialLinks.find((l) => l.name === "GitHub");
-const linkedinLink = socialLinks.find((l) => l.name === "LinkedIn");
 
 const easterEggs: Record<string, string> = {
   "sudo hire ahmed": `
@@ -70,8 +69,7 @@ $ sudo hire ahmed
 
 Ready to build something awesome together!
 
-📧 ${personalInfo.email}
-💼 ${linkedinLink?.url.replace("https://", "")}
+💬 ${personalInfo.contact}
 🐙 ${githubLink?.url.replace("https://", "")}
 \`\`\`
 
@@ -97,11 +95,10 @@ Welcome to ${personalInfo.firstName}'s portfolio. The rabbit hole goes deep - tr
 const fallbackContext = `
 ${personalInfo.fullName} - ${personalInfo.title}
 Location: ${personalInfo.location.display}
-Email: ${personalInfo.email}
+Contact: ${personalInfo.contact}
 GitHub: ${githubLink?.url.replace("https://", "")}
-LinkedIn: ${linkedinLink?.url.replace("https://", "")}
 
-Currently working at Software company as a Full Stack Developer.
+Currently working as a Full Stack Developer.
 Skills: React, Next.js, TypeScript, PHP, Node.js, LangChain, OpenAI
 `;
 

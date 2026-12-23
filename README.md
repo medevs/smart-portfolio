@@ -39,7 +39,7 @@ A modern, terminal-inspired portfolio website built with Next.js 15, featuring a
 4. **AI Capabilities**: Highlights of AI/ML expertise and interests
 5. **Experience**: Professional timeline with role details and technologies
 6. **Blog**: Latest blog posts with category filtering
-7. **CTA**: Contact section with email and LinkedIn links
+7. **CTA**: Contact section
 8. **AI Chat Widget**: Floating chatbot for interactive portfolio exploration
 
 ## Prerequisites
