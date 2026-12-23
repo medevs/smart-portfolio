@@ -14,7 +14,7 @@ import heroImage from "@/assets/profile.png";
 
 export async function generateStaticParams() {
   const paths = await getAllPostIds();
-  return paths;
+  return paths.map((path) => path.params);
 }
 
 export async function generateMetadata({
