@@ -7,6 +7,7 @@ import { ChatOpenAI } from "@langchain/openai";
 import { StringOutputParser } from "@langchain/core/output_parsers";
 import { PromptTemplate } from "@langchain/core/prompts";
 import { aiConfig, personalInfo } from "@/config";
+import { plainAnswer } from "@/lib/plainAnswer";
 
 // Get slash commands and easter eggs from config
 const SLASH_COMMANDS = aiConfig.slashCommands;
@@ -145,6 +146,12 @@ export async function POST(req: Request) {
     const commandMatch = currentMessageContent.toLowerCase();
     if (SLASH_COMMANDS[commandMatch]) {
       currentMessageContent = SLASH_COMMANDS[commandMatch].query;
+    }
+
+    if (!process.env.OPENAI_API_KEY) {
+      return new Response(plainAnswer(currentMessageContent), {
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+      });
     }
 
     // Format previous messages for context
