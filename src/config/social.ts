@@ -8,6 +8,12 @@ export const socialLinks: SocialLink[] = [
     icon: "Github",
   },
   {
+    name: "LinkedIn",
+    url: "https://linkedin.com",
+    username: "ahmed",
+    icon: "Linkedin",
+  },
+  {
     name: "Twitter",
     url: "https://twitter.com/medevsmaker",
     username: "@medevsmaker",

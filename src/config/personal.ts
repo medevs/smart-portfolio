@@ -1,10 +1,10 @@
 import type { PersonalInfo } from "./types";
 
 export const personalInfo: PersonalInfo = {
-  firstName: "medevsmaker",
+  firstName: "Ahmed",
   lastName: "",
-  fullName: "medevsmaker",
-  email: "",
+  fullName: "Ahmed",
+  email: "contact@example.com",
   location: {
     city: "Germany",
     country: "Germany",
@@ -15,9 +15,9 @@ export const personalInfo: PersonalInfo = {
     status: "available",
     message: "Available for work",
   },
-  resumeUrl: "",
+  resumeUrl: "/Ahmed_CV.pdf",
   profileImage: "/images/profile.jpeg",
   website: "https://medevsmaker.vercel.app",
   summary:
-    "Full-stack developer shipping web apps and tools for making videos in code. The farm is home base.",
+    "Full Stack Developer specializing in JavaScript, PHP, and modern web technologies. Experienced in developing efficient web applications and optimizing enterprise software. Combining technical expertise with a passion for AI to create innovative solutions.",
 };

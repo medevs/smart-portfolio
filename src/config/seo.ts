@@ -1,29 +1,48 @@
 import type { SEOConfig } from "./types";
+import { personalInfo } from "./personal";
 
 export const seoConfig: SEOConfig = {
-  siteName: "medevsmaker",
+  siteName: `${personalInfo.fullName} Portfolio`,
   siteUrl: "https://medevsmaker.vercel.app",
   description:
-    "Wander medevsmaker's farm. The courtyard workshop is ReelStyles — style packs for Claude Code that make videos in code with HyperFrames and Remotion.",
-  keywords: ["medevsmaker", "ReelStyles", "HyperFrames", "Remotion", "MentorClone", "TalkTheDoc"],
+    "Full Stack Developer & AI Engineer specializing in React, Next.js, TypeScript, and AI-powered applications. Building intelligent software with modern web technologies.",
+  keywords: [
+    "Full Stack Developer",
+    "AI Engineer",
+    "React",
+    "Next.js",
+    "TypeScript",
+    "LangChain",
+    "OpenAI",
+    "Web Development",
+    "Software Engineer",
+    personalInfo.fullName,
+  ],
   author: {
-    name: "medevsmaker",
-    url: "https://medevsmaker.vercel.app",
+    name: personalInfo.fullName,
+    url: personalInfo.website,
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "medevsmaker — a farm you can wander",
+    title: `${personalInfo.fullName} - ${personalInfo.title}`,
     description:
-      "A Middle Atlas farm you can wander. The courtyard workshop is ReelStyles. Help build the dream home.",
-    images: [],
+      "Full Stack Developer & AI Engineer building intelligent software with modern web technologies.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: `${personalInfo.fullName} - ${personalInfo.title}`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "medevsmaker — a farm you can wander",
+    title: `${personalInfo.fullName} - ${personalInfo.title}`,
     description:
-      "A Middle Atlas farm you can wander. The courtyard workshop is ReelStyles. Help build the dream home.",
-    images: [],
-    creator: "@medevsmaker",
+      "Full Stack Developer & AI Engineer building intelligent software with modern web technologies.",
+    images: ["/og-image.png"],
+    creator: "@medevs",
   },
 };

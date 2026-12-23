@@ -1,4 +1,4 @@
-import type { AboutConfig } from "./types";
+import type { AboutConfig, Language } from "./types";
 
 export const aboutConfig: AboutConfig = {
   languages: [
